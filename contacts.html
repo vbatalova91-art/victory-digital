@@ -2,81 +2,112 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Контакты Victory Digital — заказать продвижение бизнеса</title>
-  <meta name="description" content="Свяжитесь с Victory Digital, чтобы обсудить брендинг, стратегию маркетинга, рекламу и комплексное продвижение вашего бизнеса.">
-  <meta name="keywords" content="контакты digital агентства, заказать маркетинг, продвижение бизнеса, брендинг">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Контакты Victory Digital — заказать продвижение бизнеса</title>
+<meta name="description" content="Свяжитесь с Victory Digital, чтобы обсудить брендинг, маркетинговую стратегию, рекламу и комплексное продвижение бизнеса.">
+<meta name="keywords" content="контакты digital агентства, заказать маркетинг, продвижение бизнеса, брендинг">
+
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header>
-  <nav>
-    <a href="index.html">Главная</a>
-    <a href="services.html">Услуги</a>
-    <a href="cases.html">Кейсы</a>
-    <a href="blog.html">Блог</a>
-    <a href="about.html">О нас</a>
-    <a href="contacts.html">Контакты</a>
-  </nav>
+<div class="container nav">
+<a href="index.html" class="logo">VICTORY<span>.</span></a>
+<nav>
+<a href="index.html">Главная</a>
+<a href="services.html">Услуги</a>
+<a href="cases.html">Кейсы</a>
+<a href="blog.html">Блог</a>
+<a href="about.html">О нас</a>
+<a href="contacts.html">Контакты</a>
+</nav>
+</div>
 </header>
 
-<main>
-  <section>
-    <h1>Свяжитесь с Victory Digital</h1>
-    <p>Расскажите о своём бизнесе и задачах. Мы поможем подобрать подходящее решение для развития бренда и привлечения клиентов.</p>
-  </section>
+<main class="container page">
 
-  <section>
-    <h2>Обсудим ваш проект</h2>
-    <form action="mailto:example@email.com" method="post" enctype="text/plain">
-      <label for="name">Ваше имя</label><br>
-      <input type="text" id="name" name="name" placeholder="Введите имя" required><br><br>
+<section>
+<p class="eyebrow">CONTACTS</p>
+<h1>Свяжитесь с Victory Digital</h1>
+<p class="hero-text">
+Расскажите о своём бизнесе и задачах.
+Мы поможем подобрать подходящее решение
+для развития бренда и привлечения клиентов.
+</p>
+</section>
 
-      <label for="email">Ваш email</label><br>
-      <input type="email" id="email" name="email" placeholder="Введите email" required><br><br>
+<section>
+<h2>Обсудим ваш проект</h2>
 
-      <label for="service">Интересующая услуга</label><br>
-      <select id="service" name="service">
-        <option>Упаковка бренда</option>
-        <option>Маркетинговая стратегия</option>
-        <option>SEO-продвижение</option>
-        <option>Контекстная реклама</option>
-        <option>Таргетированная реклама</option>
-        <option>SMM</option>
-        <option>Аналитика</option>
-        <option>Комплексное продвижение</option>
-      </select><br><br>
+<form action="mailto:ВАША_ПОЧТА" method="post" enctype="text/plain">
 
-      <label for="message">Расскажите о задаче</label><br>
-      <textarea id="message" name="message" placeholder="Опишите ваш проект"></textarea><br><br>
+<label for="name">Ваше имя</label>
+<input type="text" id="name" name="name" placeholder="Введите имя" required>
 
-      <button type="submit">Отправить заявку</button>
-    </form>
-  </section>
+<label for="email">Ваш email</label>
+<input type="email" id="email" name="email" placeholder="Введите email" required>
 
-  <section>
-    <h2>Наши контакты</h2>
-    <p>Email: укажите рабочую почту</p>
-    <p>Телефон: укажите рабочий номер</p>
-    <p>Мессенджеры: добавьте ссылки на ваши аккаунты</p>
-    <p>График работы: понедельник — пятница, 10:00–18:00</p>
-  </section>
+<label for="service">Интересующая услуга</label>
+<select id="service" name="service" required>
+<option value="">Выберите услугу</option>
+<option>Упаковка бренда</option>
+<option>Маркетинговая стратегия</option>
+<option>SEO-продвижение</option>
+<option>Контекстная реклама</option>
+<option>Таргетированная реклама</option>
+<option>SMM</option>
+<option>Аналитика</option>
+<option>Комплексное продвижение</option>
+</select>
 
-  <section>
-    <h2>Где мы находимся</h2>
-    <p>Работаем онлайн и взаимодействуем с клиентами дистанционно.</p>
-  </section>
+<label for="message">Расскажите о задаче</label>
+<textarea id="message" name="message" rows="5" placeholder="Опишите ваш проект" required></textarea>
+
+<label>
+<input type="checkbox" name="consent" required>
+Я согласен(на) на обработку персональных данных
+в соответствии с <a href="privacy.html">политикой конфиденциальности</a>.
+</label>
+
+<button type="submit" class="button">Отправить заявку →</button>
+
+</form>
+
+<p><small>
+Форма является демонстрационной. Для реального приёма заявок
+необходимо подключить рабочую почту или сервис обработки форм.
+</small></p>
+</section>
+
+<section>
+<h2>Наши контакты</h2>
+<p>Email: укажите рабочую почту</p>
+<p>Телефон: укажите рабочий номер</p>
+<p>Мессенджеры: добавьте ссылки на рабочие аккаунты</p>
+<p>График работы: понедельник — пятница, 10:00–18:00</p>
+</section>
+
+<section>
+<h2>Где мы находимся</h2>
+<p>
+Victory Digital работает в онлайн-формате.
+Мы взаимодействуем с клиентами дистанционно,
+что позволяет обсуждать и вести проекты из разных городов.
+</p>
+</section>
+
 </main>
 
 <footer>
-  <p>© 2026 Victory Digital. Все права защищены.</p>
-  <a href="index.html">Главная</a>
-  <a href="services.html">Услуги</a>
-  <a href="contacts.html">Контакты</a>
-  <a href="privacy.html">Политика конфиденциальности</a>
-  <a href="offer.html">Публичная оферта</a>
+<div class="container">
+<p>VICTORY DIGITAL © 2026</p>
+<p>Стратегия. Креатив. Результат.</p>
+<a href="privacy.html">Политика конфиденциальности</a>
+<a href="offer.html">Публичная оферта</a>
+</div>
 </footer>
 
 </body>
